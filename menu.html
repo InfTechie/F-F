@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Food & Fire Menu - Delicious grilled food, burgers, boeries, and refreshing drinks in Cape Town.">
+    <meta name="keywords" content="menu, grilled food, burgers, boeries, drinks, Cape Town">
+    <title>Menu - Food & Fire</title>
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav>
+        <div class="container">
+            <a href="index.html" class="logo">
+                <img src="images/logo.jpg" alt="Food & Fire Logo">
+                <span>Food & Fire</span>
+            </a>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" style="padding: 2rem 1rem; text-align: center;">
+        <div class="container">
+            <h1>Our Menu</h1>
+            <p>Delicious grilled food and refreshing drinks</p>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section class="menu-section">
+        <div class="container">
+            <h2>Menu Categories</h2>
+            
+            <!-- Menu Tabs -->
+            <div class="menu-tabs">
+                <button class="menu-tab active" onclick="showCategory(0)">Boeries & Burgers</button>
+                <button class="menu-tab" onclick="showCategory(1)">Combo Meals</button>
+                <button class="menu-tab" onclick="showCategory(2)">Drinks</button>
+            </div>
+
+            <!-- Boeries & Burgers -->
+            <div id="category-0" class="menu-items">
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h3>Boerewors Roll</h3>
+                        <span class="menu-item-price">R30</span>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h3>Boerewors Roll & Chips</h3>
+                        <span class="menu-item-price">R40</span>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h3>Burger</h3>
+                        <span class="menu-item-price">R30</span>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h3>Burger + Chips</h3>
+                        <span class="menu-item-price">R40</span>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h3>Gourmet Smash Burger</h3>
+                        <span class="menu-item-price">R40</span>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h3>Gourmet Smash Burger + Chips</h3>
+                        <span class="menu-item-price">R50</span>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h3>Double Smash Burger</h3>
+                        <span class="menu-item-price">R50</span>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h3>Double Smash Burger + Chips</h3>
+                        <span class="menu-item-price">R60</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Combo Meals (Hidden by default) -->
+            <div id="category-1" class="menu-items" style="display: none;">
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h3>Mix Grill</h3>
+                        <span class="menu-item-price">R300</span>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h3>Brisket Combo</h3>
+                        <span class="menu-item-price">R250</span>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h3>Boerie + Burger + Chips</h3>
+                        <span class="menu-item-price">R50</span>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h3>Double Hotdog + Chips</h3>
+                        <span class="menu-item-price">R30</span>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h3>Vienna Parcel + Chips</h3>
+                        <span class="menu-item-price">R50</span>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h3>Russian Parcel + Chips</h3>
+                        <span class="menu-item-price">R55</span>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h3>Quarter Chicken + Chips</h3>
+                        <span class="menu-item-price">R60</span>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h3>Beef Brisket Burger + Chips</h3>
+                        <span class="menu-item-price">R70</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Drinks (Hidden by default) -->
+            <div id="category-2" class="menu-items" style="display: none;">
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h3>Bashews</h3>
+                        <span class="menu-item-price">R8</span>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h3>Score</h3>
+                        <span class="menu-item-price">R12</span>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h3>440ml Coke Bottles</h3>
+                        <span class="menu-item-price">R16</span>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h3>500ml Water</h3>
+                        <span class="menu-item-price">R11</span>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h3>330ml Cappy</h3>
+                        <span class="menu-item-price">R18</span>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h3>330ml Grapetiser</h3>
+                        <span class="menu-item-price">R22</span>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h3>1.5L Coke</h3>
+                        <span class="menu-item-price">R17</span>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h3>2L Coke</h3>
+                        <span class="menu-item-price">R35</span>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h3>1.5L Fanta</h3>
+                        <span class="menu-item-price">R17</span>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h3>Reboost</h3>
+                        <span class="menu-item-price">R12</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Menu Note -->
+            <div class="menu-note">
+                ⚠️ All foods strictly Halaal • Prices subject to change without notice • EABE
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <h2>Hungry for more?</h2>
+            <p>Visit us in Cape Town and experience the fire in every bite</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div>
+                <h3>Food & Fire</h3>
+                <p>Authentic grilled food and delicious burgers in the heart of Cape Town. Experience the fire in every bite.</p>
+            </div>
+            <div>
+                <h3>Contact</h3>
+                <p>📍 Cape Town, South Africa</p>
+                <p>📞 +27 (0) XXX XXX XXX</p>
+                <p>📧 info@foodandfire.co.za</p>
+            </div>
+            <div>
+                <h3>Follow Us</h3>
+                <div class="social-links">
+                    <a href="https://instagram.com/foodandfirecpt" target="_blank" rel="noopener noreferrer">📱</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Food & Fire. All rights reserved. Based in Cape Town, South Africa.</p>
+        </div>
+    </footer>
+
+    <script>
+        function showCategory(index) {
+            // Hide all categories
+            document.getElementById('category-0').style.display = 'none';
+            document.getElementById('category-1').style.display = 'none';
+            document.getElementById('category-2').style.display = 'none';
+
+            // Remove active class from all tabs
+            const tabs = document.querySelectorAll('.menu-tab');
+            tabs.forEach(tab => tab.classList.remove('active'));
+
+            // Show selected category
+            document.getElementById('category-' + index).style.display = 'grid';
+
+            // Add active class to clicked tab
+            event.target.classList.add('active');
+        }
+    </script>
+</body>
+</html>
